@@ -429,7 +429,7 @@ GameObject:
   - component: {fileID: 551292163}
   - component: {fileID: 551292162}
   m_Layer: 0
-  m_Name: UI_password_manager
+  m_Name: UI_Password_Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -447,7 +447,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b60a61da63d61eb46b22047f1524c7b1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  TxtResultadoContraTexto: {fileID: 1899844313}
   txtResultadocontra: {fileID: 1899844311}
+  InputPassword: {fileID: 1942517636}
 --- !u!4 &551292163
 Transform:
   m_ObjectHideFlags: 0
@@ -1511,7 +1513,7 @@ GameObject:
   - component: {fileID: 1942517637}
   - component: {fileID: 1942517636}
   m_Layer: 5
-  m_Name: InputField (TMP)
+  m_Name: InputPassword
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
